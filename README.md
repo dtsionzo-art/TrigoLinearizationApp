@@ -1,0 +1,2 @@
+# TrigoLinearizationApp
+Trigonometric linearization
